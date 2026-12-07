@@ -1,0 +1,39 @@
+﻿product,enum_scope,native_value,meaning,next_values,source_ids
+OfficeRnD,Resource,Available,今天及以后无 membership,"Reserved,Unavailable,Occupied,Available Soon",S13
+OfficeRnD,Resource,Occupied,membership 无结束日或结束日超过 90 天,"Available Soon,Unavailable",S13
+OfficeRnD,Resource,Available Soon,membership 90 天内结束且之后无其他 membership,"Occupied,Unavailable",S13
+OfficeRnD,Resource,Reserved,未来起租、今天仍可用,"Occupied,Unavailable",S13
+OfficeRnD,Resource,Unavailable,起租日在未来或结束日已过,"Available,Reserved",S13
+OfficeRnD,Resource,Interest,已记录商机并锁定资源,"Reserved,Available",S13
+OfficeRnD,Contract status,Draft,草稿,"Not Signed,Canceled",S15
+OfficeRnD,Contract status,Not Signed,待签署,"Signed,Canceled",S15
+OfficeRnD,Contract status,Signed,已签署,"Terminated,Canceled",S15
+OfficeRnD,Contract status,Canceled,已取消,,S15
+OfficeRnD,Contract status,Terminated,已终止,,S15
+OfficeRnD,Contract stage,Active,履约中,"Up for renewal,Notice Served,Expired,Terminated",S15
+OfficeRnD,Contract stage,Up for renewal,进入续约窗口,"Not Renewed,Notice Served,Expired",S15
+OfficeRnD,Contract stage,Not Renewed,通知期内未续约,"Notice Served,Expired",S15
+OfficeRnD,Contract stage,Notice Served,已发退租通知,"Expired,Terminated",S15
+OfficeRnD,Contract stage,Expired,已到期,,S15
+OfficeRnD,Contract stage,Terminated,已终止,,S15
+Nexudus,Contract,Active,生效中,"Paused,Frozen,Suspended,Cancelled,Inactive",S01
+Nexudus,Contract,Inactive,未开始或已不再运行,Active,S01
+Nexudus,Contract,Paused,暂停且无下次发票日,"Active,Cancelled",S01
+Nexudus,Contract,Frozen,冻结,"Active,Cancelled",S01
+Nexudus,Contract,Suspended,挂起,"Active,Cancelled",S01
+Nexudus,Contract,Cancelled,已取消,,S01
+Nexudus,Booking,Tentative,等待管理员确认，占位不计费,"Confirmed,Cancelled,Void",S02
+Nexudus,Booking,Confirmed,已确认,"Charged,Invoiced,Paid,Cancelled",S02
+Nexudus,Booking,Charged,已入账未开票,"Invoiced,Paid,Credited",S02
+Nexudus,Booking,Invoiced,已开票,"Paid,Credited",S02
+Nexudus,Booking,Paid,已支付,Credited,S02
+Nexudus,Booking,Credited,已用额度抵扣,,S02
+Nexudus,Booking,Draft,草稿,"Confirmed,Cancelled",S02
+Nexudus,Booking,Void,作废,,S02
+Nexudus,Booking,Cancelled,已取消,,S02
+Cobot,Implicit,可预订,can_book=true 且未隐藏,"预订,隐藏",S34
+Cobot,Implicit,隐藏,hidden=true，仅不出现在列表,可预订,S34
+Cobot,Implicit,禁止预订,can_book=false，预订返回 403,可预订,S34
+Cobot,Implicit,会员有效,membership 在有效期内,"取消待结束,已结束",S35
+Cobot,Implicit,取消待结束,已取消但保留至结束日,已结束,S29
+Cobot,Implicit,已结束,membership 到期或被删除,,S35

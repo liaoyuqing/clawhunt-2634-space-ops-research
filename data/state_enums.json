@@ -1,0 +1,188 @@
+{
+  "Nexudus": [
+    {
+      "state_code": "S1",
+      "state_zh": "空置",
+      "native_ref": "无 Active 合同 + item In service + 无未取消预订",
+      "meaning": "单元可分配、可预订",
+      "entry_criteria": "无生效合同、无占位预订、In service 为真",
+      "next_states": "S2,S3,S6",
+      "source_ids": "S01|S02|S03",
+      "note": "Nexudus 无单一房态字段，由合同、预订与 In service 推导"
+    },
+    {
+      "state_code": "S2",
+      "state_zh": "预留",
+      "native_ref": "Tentative 预订（资源 Requires confirmation）",
+      "meaning": "已被预订占位，等待确认，不计费",
+      "entry_criteria": "可预订资源收到预订且需管理员确认",
+      "next_states": "S4,S1",
+      "source_ids": "S02",
+      "note": "仅对可预订资源成立；合同占用不进入此状态"
+    },
+    {
+      "state_code": "S3",
+      "state_zh": "已签约待入驻",
+      "native_ref": "合同 Active 且 Start date 在未来",
+      "meaning": "合同已生效，起租日未到",
+      "entry_criteria": "合同已签、起租日晚于今天",
+      "next_states": "S4,S5,S1",
+      "source_ids": "S01",
+      "note": "未来起租合同只能分配到起租日空闲的 unit"
+    },
+    {
+      "state_code": "S4",
+      "state_zh": "在租",
+      "native_ref": "合同 Active 且已过起租日、未到结束日",
+      "meaning": "客户正在使用该单元",
+      "entry_criteria": "合同 Active，起租日不晚于今天，结束日晚于今天",
+      "next_states": "S5,S6,S1",
+      "source_ids": "S01",
+      "note": "合同 Active 期间平面图 item 显示 occupied"
+    },
+    {
+      "state_code": "S5",
+      "state_zh": "即将到期",
+      "native_ref": "合同 Active 且结束日进入提醒窗口",
+      "meaning": "合同即将结束，待续约",
+      "entry_criteria": "结束日减今天小于等于提醒窗口（建议 30 天）",
+      "next_states": "S4,S1",
+      "source_ids": "S01|S05",
+      "note": "用 upcoming renewals 报表提示，系统无独立状态"
+    },
+    {
+      "state_code": "S6",
+      "state_zh": "维修停用",
+      "native_ref": "item 取消 In service",
+      "meaning": "不可分配、不可预订",
+      "entry_criteria": "运营将 item 置为停用或维修",
+      "next_states": "S1,S3",
+      "source_ids": "S03",
+      "note": "停用是 item 级标记，不是合同状态"
+    }
+  ],
+  "OfficeRnD": [
+    {
+      "state_code": "S1",
+      "state_zh": "空置",
+      "native_ref": "Available",
+      "meaning": "今天及以后没有 membership",
+      "entry_criteria": "无当前 membership 且无未来占用",
+      "next_states": "S2,S3,S6",
+      "source_ids": "S13",
+      "note": "无当前及未来占用"
+    },
+    {
+      "state_code": "S2",
+      "state_zh": "预留",
+      "native_ref": "Reserved",
+      "meaning": "未来起租，今天仍可用",
+      "entry_criteria": "存在未来起租 membership，当前无占用",
+      "next_states": "S3,S4,S1",
+      "source_ids": "S13",
+      "note": "与 Available 的区别是已有未来合同"
+    },
+    {
+      "state_code": "S3",
+      "state_zh": "已签约待入驻",
+      "native_ref": "Unavailable（起租日在未来）+ 合同 Signed",
+      "meaning": "已签约但尚未到起租日",
+      "entry_criteria": "合同 Signed，start date 在未来",
+      "next_states": "S4,S5,S1",
+      "source_ids": "S13|S14",
+      "note": "Unavailable 也用于已结束，需结合合同判断"
+    },
+    {
+      "state_code": "S4",
+      "state_zh": "在租",
+      "native_ref": "Occupied",
+      "meaning": "membership 无结束日或结束日超过 90 天",
+      "entry_criteria": "有当前 membership，结束日大于 90 天或无结束日",
+      "next_states": "S5,S6,S1",
+      "source_ids": "S13",
+      "note": "90 天阈值可按业务调整"
+    },
+    {
+      "state_code": "S5",
+      "state_zh": "即将到期",
+      "native_ref": "Available Soon",
+      "meaning": "membership 在 90 天内结束，且之后无其他 membership",
+      "entry_criteria": "结束日距今小于等于 90 天且无后续 membership",
+      "next_states": "S4,S1",
+      "source_ids": "S13",
+      "note": "若之后还有 membership 则仍为 Occupied"
+    },
+    {
+      "state_code": "S6",
+      "state_zh": "维修停用",
+      "native_ref": "无独立维修枚举，用 Unavailable 或隐藏资源近似",
+      "meaning": "资源不可用",
+      "entry_criteria": "运营人工置为不可用",
+      "next_states": "S1",
+      "source_ids": "S13",
+      "note": "文档未给维修停用枚举，建议本项目单独建停用标记"
+    }
+  ],
+  "Cobot": [
+    {
+      "state_code": "S1",
+      "state_zh": "空置",
+      "native_ref": "can_book=true 且无未来预订、无有效 membership",
+      "meaning": "资源可被预订",
+      "entry_criteria": "资源可预订且无占用",
+      "next_states": "S2,S3,S6",
+      "source_ids": "S34|S35",
+      "note": "无楼层与单元层级"
+    },
+    {
+      "state_code": "S2",
+      "state_zh": "预留",
+      "native_ref": "未来 from/to 预订记录",
+      "meaning": "时段已被预订",
+      "entry_criteria": "存在未来预订记录",
+      "next_states": "S4,S1",
+      "source_ids": "S36",
+      "note": "无待确认状态，创建即占用；取消即删除"
+    },
+    {
+      "state_code": "S3",
+      "state_zh": "已签约待入驻",
+      "native_ref": "membership 未来开始",
+      "meaning": "会员已创建但未到开始日",
+      "entry_criteria": "membership start date 在未来",
+      "next_states": "S4,S5,S1",
+      "source_ids": "S35|S29",
+      "note": "无合同对象，membership 是计费主体"
+    },
+    {
+      "state_code": "S4",
+      "state_zh": "在租",
+      "native_ref": "membership 有效",
+      "meaning": "会员正在计费",
+      "entry_criteria": "membership 在有效期内",
+      "next_states": "S5,S6,S1",
+      "source_ids": "S35",
+      "note": "以 membership 有效期判定"
+    },
+    {
+      "state_code": "S5",
+      "state_zh": "即将到期",
+      "native_ref": "membership 已设未来结束日或已取消待结束",
+      "meaning": "会员将在结束日终止",
+      "entry_criteria": "membership 有 cancel_at 或取消记录",
+      "next_states": "S4,S1",
+      "source_ids": "S29",
+      "note": "取消保留历史，到期前继续有效"
+    },
+    {
+      "state_code": "S6",
+      "state_zh": "维修停用",
+      "native_ref": "hidden=true 或 can_book=false",
+      "meaning": "资源隐藏或禁止预订",
+      "entry_criteria": "运营关闭可预订开关",
+      "next_states": "S1",
+      "source_ids": "S34",
+      "note": "hidden 仅隐藏，can_book=false 时预订返回 403，无维修语义"
+    }
+  ]
+}

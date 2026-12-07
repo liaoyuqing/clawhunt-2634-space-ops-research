@@ -1,0 +1,31 @@
+﻿no,category,feature,nexudus,officernd,cobot,source_ids
+F01,空间资源模型,场地→楼层→单元→可预订资源,支持，Location 可嵌套，每层平面图，item 类型含 Dedicated desk/Hot-desk/Office/Room,支持，Location→Floor→Resource，Resource 可绑平面图 shape 或 Space Type,部分，只有 Resource 与资源类型；楼层/平面图/单元层级未公开,S03|S13|S34
+F02,空间资源模型,单元与合同绑定,支持，合同可含办公室/工位 unit，Active 期间占用,支持，Lease/License 合同可含 office/desk/resource,未公开，membership/plan 无固定工位字段,S01|S14|S35
+F03,预订,会议室/工位按时段预订,支持，会员在门户/平面图选资源,支持，Meeting Room/Desk 按政策预订,支持，会议室/工位/设备按小时或固定价,S02|S17|S28
+F04,预订,预订需管理员审批,支持，Resource 设 Requires confirmation 后预订进 Tentative,支持，booking policy 可要求管理员审批,未公开，未见审批策略或待确认状态,S02|S17|S28
+F05,预订,取消/改期规则,支持，按状态流转取消、可转资源,支持，政策限制内改期/取消，可设 no-show 释放,支持，cancellation_period 内会员可改删，管理员不受限,S02|S17|S34
+F06,CRM,企业/联系人档案,支持，Coworkers 与 CRM，member/contact 由合同区分,支持，Companies/Members/Contacts,支持，Members & Contacts；销售管道未公开,S01|S14|S35
+F07,合同,会员计划/价格模板,支持，plan 定义价格、周期、福利,支持，billing plan 定义价格与周期,支持，membership plan 定义价格与周期,S11|S14|S33
+F08,合同,附加项/一次性收费,支持，Products/Extra services/预订附加项,支持，one-off billing plan、setup fee,支持，Booking Extras 与一次性费用,S11|S14|S28
+F09,合同,一家企业多份合同,支持，多合同并行，其中一份主合同,支持，按公司/签署人分别建合同，文档未限数量,未公开，以 membership 为计费单位，无独立合同对象,S01|S14|S29
+F10,合同,合同状态/期限/续约,支持，6 种合同状态、起止日、续约日与合同日历,支持，status+stage 两套标签，续约需手工建新合同,未公开，无合同对象，仅有 membership 周期,S01|S15|S29
+F11,计费,预付额度/次数包,支持，time/money/printing credit 与 time passes,支持，booking credits/coins,支持，Time Passes/Prepaid passes,S04|S18|S33
+F12,计费,后付账期,支持，next invoice date 与 due date，到期扣款,支持，billing plan 月付，发票有 due date,支持，续费日与每月出账日两条周期,S12|S14|S26
+F13,计费,按量计费-会议室/工时,支持，按预订时长计价并可抵扣 credit,支持，资源费率与 booking credits,支持，按小时或固定价,S02|S17|S28
+F14,计费,按量计费-打印,支持，printing credit 走打印管理集成,未公开,未公开,S04
+F15,计费,周期自动出账,支持，合同周期出账与附加发票，每 15 分钟扫描,支持，billing plan 周期生成发票,支持，两条周期自动生成并发送,S12|S14|S26
+F16,账单,会员查看发票/账单,支持，会员门户与 App 查看/支付发票,支持，会员门户查看与支付,支持，会员门户展示发票,S12|S24|S26
+F17,账单,逾期催缴,支持，Due 状态、提醒与 Debtors 报表,支持，逾期提醒与失败支付通知,支持，Payment Reminders，Late 为出账后 3 天,S12|S16|S27
+F18,账单,在线支付/自动扣款,支持，Stripe/GoCardless/PayPal，到期自动扣,支持，连接网关自动收款,支持，自动支付方式，失败重试 3 次,S09|S24|S26
+F19,门户,会员自助门户,支持，Members Portal,支持，Member Portal,支持，会员门户,S10|S38|S26
+F20,门户,原生移动 App,支持，Passport iOS/Android,支持，官方 Mobile Apps 文档集,未公开，本次资料未见原生 App,S10|S39
+F21,门户,访客邀请/到访管理,支持，Visitors、booking guest、tour，生成 check-in code,支持，Visitor Hub，会员可在预订中邀请访客,部分，到店 guest check-in 与 External Bookings；在线邀请未公开,S06|S38|S37
+F22,集成,门禁集成,支持，厂商连接器与 Custom Access Control API,支持，Integration Hub，OfficeRnD 为授权事实源,支持，Kisi/SALTO KS/tapkey 等,S08|S19|S31
+F23,集成,Wi-Fi/网络集成,支持，MikroTik/Layer8/Nexudus Connect,未公开,支持，RADIUS/captive portal,S08|S32
+F24,报表,出租率,支持，Occupancy 按工位/办公室/公司/区域/计划/资源,支持，Occupancy 仪表盘,未公开，四张核心报表不含出租率,S05|S23|S30
+F25,报表,即将到期合同,支持，Members & Contacts 的 upcoming renewals 与合同日历,支持，Contracts Overview 的 Ending/Up for renewal,未公开，仅有会员取消记录,S05|S21|S30
+F26,报表,应收账龄,支持，Debtors 未付/逾期/欠款时长,支持，AR Aging 1-30/31-60/61-90/90+,未公开，有 Late 与提醒，无账龄报表,S05|S16|S30
+F27,集成,开放 API/Webhook,支持，REST API 与 WebHooks,支持，API v2 与 webhooks，提供 v1 迁移指南,支持，API v1/v2,S07|S22|S25|S36
+F28,服务,报修/工单,支持，会员门户 Help Desk,支持，Member Portal Tickets，含分类/严重度/附件,未公开,S40|S20
+F29,报表,数据导出/自定义分析,支持，Export to Excel 与 Explore/BigQuery,部分，Data Hub 仪表盘；导出方式未公开,未公开,S05|S23|S30
+F30,空间,多地点/多楼层,支持，Location 可嵌套，每层平面图,支持，Locations 与 Floors,未公开,S03|S13|S34

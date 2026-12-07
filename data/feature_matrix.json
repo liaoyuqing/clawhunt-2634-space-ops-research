@@ -1,0 +1,272 @@
+[
+  {
+    "no": "F01",
+    "category": "空间资源模型",
+    "feature": "场地→楼层→单元→可预订资源",
+    "nexudus": "支持，Location 可嵌套，每层平面图，item 类型含 Dedicated desk/Hot-desk/Office/Room",
+    "officernd": "支持，Location→Floor→Resource，Resource 可绑平面图 shape 或 Space Type",
+    "cobot": "部分，只有 Resource 与资源类型；楼层/平面图/单元层级未公开",
+    "source_ids": "S03|S13|S34"
+  },
+  {
+    "no": "F02",
+    "category": "空间资源模型",
+    "feature": "单元与合同绑定",
+    "nexudus": "支持，合同可含办公室/工位 unit，Active 期间占用",
+    "officernd": "支持，Lease/License 合同可含 office/desk/resource",
+    "cobot": "未公开，membership/plan 无固定工位字段",
+    "source_ids": "S01|S14|S35"
+  },
+  {
+    "no": "F03",
+    "category": "预订",
+    "feature": "会议室/工位按时段预订",
+    "nexudus": "支持，会员在门户/平面图选资源",
+    "officernd": "支持，Meeting Room/Desk 按政策预订",
+    "cobot": "支持，会议室/工位/设备按小时或固定价",
+    "source_ids": "S02|S17|S28"
+  },
+  {
+    "no": "F04",
+    "category": "预订",
+    "feature": "预订需管理员审批",
+    "nexudus": "支持，Resource 设 Requires confirmation 后预订进 Tentative",
+    "officernd": "支持，booking policy 可要求管理员审批",
+    "cobot": "未公开，未见审批策略或待确认状态",
+    "source_ids": "S02|S17|S28"
+  },
+  {
+    "no": "F05",
+    "category": "预订",
+    "feature": "取消/改期规则",
+    "nexudus": "支持，按状态流转取消、可转资源",
+    "officernd": "支持，政策限制内改期/取消，可设 no-show 释放",
+    "cobot": "支持，cancellation_period 内会员可改删，管理员不受限",
+    "source_ids": "S02|S17|S34"
+  },
+  {
+    "no": "F06",
+    "category": "CRM",
+    "feature": "企业/联系人档案",
+    "nexudus": "支持，Coworkers 与 CRM，member/contact 由合同区分",
+    "officernd": "支持，Companies/Members/Contacts",
+    "cobot": "支持，Members & Contacts；销售管道未公开",
+    "source_ids": "S01|S14|S35"
+  },
+  {
+    "no": "F07",
+    "category": "合同",
+    "feature": "会员计划/价格模板",
+    "nexudus": "支持，plan 定义价格、周期、福利",
+    "officernd": "支持，billing plan 定义价格与周期",
+    "cobot": "支持，membership plan 定义价格与周期",
+    "source_ids": "S11|S14|S33"
+  },
+  {
+    "no": "F08",
+    "category": "合同",
+    "feature": "附加项/一次性收费",
+    "nexudus": "支持，Products/Extra services/预订附加项",
+    "officernd": "支持，one-off billing plan、setup fee",
+    "cobot": "支持，Booking Extras 与一次性费用",
+    "source_ids": "S11|S14|S28"
+  },
+  {
+    "no": "F09",
+    "category": "合同",
+    "feature": "一家企业多份合同",
+    "nexudus": "支持，多合同并行，其中一份主合同",
+    "officernd": "支持，按公司/签署人分别建合同，文档未限数量",
+    "cobot": "未公开，以 membership 为计费单位，无独立合同对象",
+    "source_ids": "S01|S14|S29"
+  },
+  {
+    "no": "F10",
+    "category": "合同",
+    "feature": "合同状态/期限/续约",
+    "nexudus": "支持，6 种合同状态、起止日、续约日与合同日历",
+    "officernd": "支持，status+stage 两套标签，续约需手工建新合同",
+    "cobot": "未公开，无合同对象，仅有 membership 周期",
+    "source_ids": "S01|S15|S29"
+  },
+  {
+    "no": "F11",
+    "category": "计费",
+    "feature": "预付额度/次数包",
+    "nexudus": "支持，time/money/printing credit 与 time passes",
+    "officernd": "支持，booking credits/coins",
+    "cobot": "支持，Time Passes/Prepaid passes",
+    "source_ids": "S04|S18|S33"
+  },
+  {
+    "no": "F12",
+    "category": "计费",
+    "feature": "后付账期",
+    "nexudus": "支持，next invoice date 与 due date，到期扣款",
+    "officernd": "支持，billing plan 月付，发票有 due date",
+    "cobot": "支持，续费日与每月出账日两条周期",
+    "source_ids": "S12|S14|S26"
+  },
+  {
+    "no": "F13",
+    "category": "计费",
+    "feature": "按量计费-会议室/工时",
+    "nexudus": "支持，按预订时长计价并可抵扣 credit",
+    "officernd": "支持，资源费率与 booking credits",
+    "cobot": "支持，按小时或固定价",
+    "source_ids": "S02|S17|S28"
+  },
+  {
+    "no": "F14",
+    "category": "计费",
+    "feature": "按量计费-打印",
+    "nexudus": "支持，printing credit 走打印管理集成",
+    "officernd": "未公开",
+    "cobot": "未公开",
+    "source_ids": "S04"
+  },
+  {
+    "no": "F15",
+    "category": "计费",
+    "feature": "周期自动出账",
+    "nexudus": "支持，合同周期出账与附加发票，每 15 分钟扫描",
+    "officernd": "支持，billing plan 周期生成发票",
+    "cobot": "支持，两条周期自动生成并发送",
+    "source_ids": "S12|S14|S26"
+  },
+  {
+    "no": "F16",
+    "category": "账单",
+    "feature": "会员查看发票/账单",
+    "nexudus": "支持，会员门户与 App 查看/支付发票",
+    "officernd": "支持，会员门户查看与支付",
+    "cobot": "支持，会员门户展示发票",
+    "source_ids": "S12|S24|S26"
+  },
+  {
+    "no": "F17",
+    "category": "账单",
+    "feature": "逾期催缴",
+    "nexudus": "支持，Due 状态、提醒与 Debtors 报表",
+    "officernd": "支持，逾期提醒与失败支付通知",
+    "cobot": "支持，Payment Reminders，Late 为出账后 3 天",
+    "source_ids": "S12|S16|S27"
+  },
+  {
+    "no": "F18",
+    "category": "账单",
+    "feature": "在线支付/自动扣款",
+    "nexudus": "支持，Stripe/GoCardless/PayPal，到期自动扣",
+    "officernd": "支持，连接网关自动收款",
+    "cobot": "支持，自动支付方式，失败重试 3 次",
+    "source_ids": "S09|S24|S26"
+  },
+  {
+    "no": "F19",
+    "category": "门户",
+    "feature": "会员自助门户",
+    "nexudus": "支持，Members Portal",
+    "officernd": "支持，Member Portal",
+    "cobot": "支持，会员门户",
+    "source_ids": "S10|S38|S26"
+  },
+  {
+    "no": "F20",
+    "category": "门户",
+    "feature": "原生移动 App",
+    "nexudus": "支持，Passport iOS/Android",
+    "officernd": "支持，官方 Mobile Apps 文档集",
+    "cobot": "未公开，本次资料未见原生 App",
+    "source_ids": "S10|S39"
+  },
+  {
+    "no": "F21",
+    "category": "门户",
+    "feature": "访客邀请/到访管理",
+    "nexudus": "支持，Visitors、booking guest、tour，生成 check-in code",
+    "officernd": "支持，Visitor Hub，会员可在预订中邀请访客",
+    "cobot": "部分，到店 guest check-in 与 External Bookings；在线邀请未公开",
+    "source_ids": "S06|S38|S37"
+  },
+  {
+    "no": "F22",
+    "category": "集成",
+    "feature": "门禁集成",
+    "nexudus": "支持，厂商连接器与 Custom Access Control API",
+    "officernd": "支持，Integration Hub，OfficeRnD 为授权事实源",
+    "cobot": "支持，Kisi/SALTO KS/tapkey 等",
+    "source_ids": "S08|S19|S31"
+  },
+  {
+    "no": "F23",
+    "category": "集成",
+    "feature": "Wi-Fi/网络集成",
+    "nexudus": "支持，MikroTik/Layer8/Nexudus Connect",
+    "officernd": "未公开",
+    "cobot": "支持，RADIUS/captive portal",
+    "source_ids": "S08|S32"
+  },
+  {
+    "no": "F24",
+    "category": "报表",
+    "feature": "出租率",
+    "nexudus": "支持，Occupancy 按工位/办公室/公司/区域/计划/资源",
+    "officernd": "支持，Occupancy 仪表盘",
+    "cobot": "未公开，四张核心报表不含出租率",
+    "source_ids": "S05|S23|S30"
+  },
+  {
+    "no": "F25",
+    "category": "报表",
+    "feature": "即将到期合同",
+    "nexudus": "支持，Members & Contacts 的 upcoming renewals 与合同日历",
+    "officernd": "支持，Contracts Overview 的 Ending/Up for renewal",
+    "cobot": "未公开，仅有会员取消记录",
+    "source_ids": "S05|S21|S30"
+  },
+  {
+    "no": "F26",
+    "category": "报表",
+    "feature": "应收账龄",
+    "nexudus": "支持，Debtors 未付/逾期/欠款时长",
+    "officernd": "支持，AR Aging 1-30/31-60/61-90/90+",
+    "cobot": "未公开，有 Late 与提醒，无账龄报表",
+    "source_ids": "S05|S16|S30"
+  },
+  {
+    "no": "F27",
+    "category": "集成",
+    "feature": "开放 API/Webhook",
+    "nexudus": "支持，REST API 与 WebHooks",
+    "officernd": "支持，API v2 与 webhooks，提供 v1 迁移指南",
+    "cobot": "支持，API v1/v2",
+    "source_ids": "S07|S22|S25|S36"
+  },
+  {
+    "no": "F28",
+    "category": "服务",
+    "feature": "报修/工单",
+    "nexudus": "支持，会员门户 Help Desk",
+    "officernd": "支持，Member Portal Tickets，含分类/严重度/附件",
+    "cobot": "未公开",
+    "source_ids": "S40|S20"
+  },
+  {
+    "no": "F29",
+    "category": "报表",
+    "feature": "数据导出/自定义分析",
+    "nexudus": "支持，Export to Excel 与 Explore/BigQuery",
+    "officernd": "部分，Data Hub 仪表盘；导出方式未公开",
+    "cobot": "未公开",
+    "source_ids": "S05|S23|S30"
+  },
+  {
+    "no": "F30",
+    "category": "空间",
+    "feature": "多地点/多楼层",
+    "nexudus": "支持，Location 可嵌套，每层平面图",
+    "officernd": "支持，Locations 与 Floors",
+    "cobot": "未公开",
+    "source_ids": "S03|S13|S34"
+  }
+]

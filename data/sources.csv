@@ -1,0 +1,41 @@
+﻿source_id,product,source_type,title,url,access_date,used_for,note
+S01,Nexudus,帮助中心,Contracts,https://learn.nexudus.com/platform/finance/contracts,2026-12-07,合同对象、6 种合同状态、主合同、起租日规则,官方公开页面
+S02,Nexudus,帮助中心,Bookings,https://learn.nexudus.com/platform/operations/bookings,2026-12-07,9 种预订状态、资源确认、会议室按量,官方公开页面
+S03,Nexudus,帮助中心,Floor plans,https://learn.nexudus.com/platform/billing/floor-plans,2026-12-07,场地/楼层/平面图/单元类型/In service,官方公开页面
+S04,Nexudus,帮助中心,Credits,https://learn.nexudus.com/platform/billing/credits,2026-12-07,time/money/printing credit 抵扣,官方公开页面
+S05,Nexudus,帮助中心,Reports,https://learn.nexudus.com/platform/analytics/reports,2026-12-07,Occupancy/Debtors/upcoming renewals 等报表,官方公开页面
+S06,Nexudus,帮助中心,Visitors,https://learn.nexudus.com/platform/operations/visitors,2026-12-07,访客类型/7 种访客状态/check-in code,官方公开页面
+S07,Nexudus,API文档,Get coworker contracts,https://learn.nexudus.com/rest-api/billing/get-coworkercontracts,2026-12-07,合同 API 字段与 Active 系统管理,官方公开页面
+S08,Nexudus,帮助中心,Access control,https://learn.nexudus.com/integrations/access-control/overview,2026-12-07,门禁连接器与 Custom Access Control API,官方公开页面
+S09,Nexudus,帮助中心,Payment gateways,https://learn.nexudus.com/integrations/payment-gateways,2026-12-07,Stripe/GoCardless/PayPal 等支付方式,官方公开页面
+S10,Nexudus,帮助中心,Passport,https://learn.nexudus.com/passport/overview,2026-12-07,iOS/Android 会员 App 能力,官方公开页面
+S11,Nexudus,帮助中心,Plans,https://learn.nexudus.com/platform/billing/plans,2026-12-07,计划价格/周期/计费日/附加发票,官方公开页面
+S12,Nexudus,帮助中心,Invoices,https://learn.nexudus.com/platform/finance/invoices,2026-12-07,自动出账、6 种发票状态、到期扣款,官方公开页面
+S13,OfficeRnD,帮助中心,Flex resource statuses,https://help.officernd.com/en/articles/277205-flex-resource-statuses,2026-12-07,6 种资源状态定义与推导,官方公开页面
+S14,OfficeRnD,帮助中心,Create a contract,https://help-flex.officernd.com/en/articles/670936-create-a-contract,2026-12-07,合同类型/签署方/billing plan/资源,官方公开页面
+S15,OfficeRnD,帮助中心,Track contract stages and statuses,https://help-flex.officernd.com/en/articles/248590-track-a-contract-through-its-stages-and-statuses,2026-12-07,status 与 stage 两套标签、续约流程,官方公开页面
+S16,OfficeRnD,帮助中心,AR Aging dashboard,https://help-flex.officernd.com/en/articles/248663-data-hub-ar-aging-dashboard,2026-12-07,四桶账龄、部分付款、Top 20,官方公开页面
+S17,OfficeRnD,帮助中心,Set up booking policies,https://help.officernd.com/en/articles/248555-flex-set-up-booking-policies,2026-12-07,审批/缓冲/时长/check-in/no-show,官方公开页面
+S18,OfficeRnD,帮助中心,Booking credits explained,https://help-flex.officernd.com/en/articles/248557-booking-credits-explained,2026-12-07,credit=1 小时、0.25 取整、coins,官方公开页面
+S19,OfficeRnD,帮助中心,Door access integrations,https://help-flex.officernd.com/en/articles/249032-door-access-integrations,2026-12-07,Integration Hub 门禁授权模型,官方公开页面
+S20,OfficeRnD,帮助中心,Member portal support tickets,https://help-flex.officernd.com/en/articles/284887-member-portal-submit-and-review-support-tickets,2026-12-07,报修工单分类/严重度/状态,官方公开页面
+S21,OfficeRnD,帮助中心,Contracts overview dashboard,https://help-flex.officernd.com/en/articles/264456-data-hub-contracts-overview-dashboard,2026-12-07,New/Active/Ending 合同指标,官方公开页面
+S22,OfficeRnD,API文档,Contracts API v2,https://developer.officernd.com/reference/contractscontroller_additem_apiv2,2026-12-07,合同 API 端点与组织范围,官方公开页面
+S23,OfficeRnD,帮助中心,Occupancy dashboard,https://help.officernd.com/en/articles/248500-data-hub-occupancy-overview-dashboard,2026-12-07,出租率仪表盘,官方公开页面
+S24,OfficeRnD,帮助中心,Automatically collect payments,https://help-flex.officernd.com/en/articles/658978-start-automatically-collecting-payments-from-members,2026-12-07,支付网关自动收款,官方公开页面
+S25,OfficeRnD,API文档,API v2 migration guide,https://developer.officernd.com/docs/api-v2-migration-guide,2026-12-07,v1 到 v2 迁移,官方公开页面
+S26,Cobot,帮助中心,Member invoicing,https://helpcenter.cobot.me/en/articles/1269120-member-invoicing,2026-12-07,两条出账周期/自动扣款/重试,官方公开页面
+S27,Cobot,帮助中心,Payment reminders,https://helpcenter.cobot.me/en/articles/9553348-payment-reminders,2026-12-07,Open/Paid/Late、提醒记录,官方公开页面
+S28,Cobot,帮助中心,Booking calendar,https://helpcenter.cobot.me/en/articles/6290800-cobot-s-booking-calendar,2026-12-07,资源预订/重复预订/取消期,官方公开页面
+S29,Cobot,帮助中心,Membership cancellations,https://helpcenter.cobot.me/en/articles/642096-managing-membership-cancelations-and-deletions,2026-12-07,未来结束日/按比例/不退款,官方公开页面
+S30,Cobot,帮助中心,Analytics overview,https://helpcenter.cobot.me/en/articles/4993224-analytics-overview,2026-12-07,四张核心报表与收入口径,官方公开页面
+S31,Cobot,帮助中心,Door access integrations,https://helpcenter.cobot.me/en/articles/5296973-door-access-integrations,2026-12-07,Kisi/SALTO/tapkey 等门禁,官方公开页面
+S32,Cobot,帮助中心,Wi-Fi RADIUS,https://helpcenter.cobot.me/en/articles/4872927-setting-up-wifi-radius,2026-12-07,RADIUS/captive portal,官方公开页面
+S33,Cobot,帮助中心,Time passes,https://helpcenter.cobot.me/en/articles/4917977-time-passes,2026-12-07,小时/半天/全天次数包,官方公开页面
+S34,Cobot,API文档,Resources API,https://dev.cobot.me/api-docs/resources,2026-12-07,资源字段 hidden/can_book/时长,官方公开页面
+S35,Cobot,API文档,Memberships API,https://dev.cobot.me/api-docs/memberships,2026-12-07,会员查询/取消/恢复/删除,官方公开页面
+S36,Cobot,API文档,Bookings API,https://dev.cobot.me/api-docs/bookings,2026-12-07,预订 CRUD、无状态字段,官方公开页面
+S37,Cobot,帮助中心,Checking in members and guests,https://helpcenter.cobot.me/en/articles/642124-checking-in-members-guests,2026-12-07,到店 guest 登记与 day pass,官方公开页面
+S38,OfficeRnD,帮助中心,Invite guests to a booking,https://help-flex.officernd.com/en/articles/867926-member-portal-invite-guests-and-visitors-to-a-booking,2026-12-07,会员邀请访客/前台签到,官方公开页面
+S39,OfficeRnD,帮助中心,Mobile Apps collection,https://help-flex.officernd.com/en/collections/610381-mobile-apps,2026-12-07,官方移动 App 文档集,官方公开页面
+S40,Nexudus,帮助中心,Member portal Help Desk,https://learn.nexudus.com/member-portal/dashboard/help-desk,2026-12-07,会员门户报修工单,官方公开页面

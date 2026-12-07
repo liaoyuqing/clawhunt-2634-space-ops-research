@@ -1,0 +1,402 @@
+[
+  {
+    "source_id": "S01",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Contracts",
+    "url": "https://learn.nexudus.com/platform/finance/contracts",
+    "access_date": "2026-12-07",
+    "used_for": "合同对象、6 种合同状态、主合同、起租日规则",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S02",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Bookings",
+    "url": "https://learn.nexudus.com/platform/operations/bookings",
+    "access_date": "2026-12-07",
+    "used_for": "9 种预订状态、资源确认、会议室按量",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S03",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Floor plans",
+    "url": "https://learn.nexudus.com/platform/billing/floor-plans",
+    "access_date": "2026-12-07",
+    "used_for": "场地/楼层/平面图/单元类型/In service",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S04",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Credits",
+    "url": "https://learn.nexudus.com/platform/billing/credits",
+    "access_date": "2026-12-07",
+    "used_for": "time/money/printing credit 抵扣",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S05",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Reports",
+    "url": "https://learn.nexudus.com/platform/analytics/reports",
+    "access_date": "2026-12-07",
+    "used_for": "Occupancy/Debtors/upcoming renewals 等报表",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S06",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Visitors",
+    "url": "https://learn.nexudus.com/platform/operations/visitors",
+    "access_date": "2026-12-07",
+    "used_for": "访客类型/7 种访客状态/check-in code",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S07",
+    "product": "Nexudus",
+    "source_type": "API文档",
+    "title": "Get coworker contracts",
+    "url": "https://learn.nexudus.com/rest-api/billing/get-coworkercontracts",
+    "access_date": "2026-12-07",
+    "used_for": "合同 API 字段与 Active 系统管理",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S08",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Access control",
+    "url": "https://learn.nexudus.com/integrations/access-control/overview",
+    "access_date": "2026-12-07",
+    "used_for": "门禁连接器与 Custom Access Control API",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S09",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Payment gateways",
+    "url": "https://learn.nexudus.com/integrations/payment-gateways",
+    "access_date": "2026-12-07",
+    "used_for": "Stripe/GoCardless/PayPal 等支付方式",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S10",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Passport",
+    "url": "https://learn.nexudus.com/passport/overview",
+    "access_date": "2026-12-07",
+    "used_for": "iOS/Android 会员 App 能力",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S11",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Plans",
+    "url": "https://learn.nexudus.com/platform/billing/plans",
+    "access_date": "2026-12-07",
+    "used_for": "计划价格/周期/计费日/附加发票",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S12",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Invoices",
+    "url": "https://learn.nexudus.com/platform/finance/invoices",
+    "access_date": "2026-12-07",
+    "used_for": "自动出账、6 种发票状态、到期扣款",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S13",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Flex resource statuses",
+    "url": "https://help.officernd.com/en/articles/277205-flex-resource-statuses",
+    "access_date": "2026-12-07",
+    "used_for": "6 种资源状态定义与推导",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S14",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Create a contract",
+    "url": "https://help-flex.officernd.com/en/articles/670936-create-a-contract",
+    "access_date": "2026-12-07",
+    "used_for": "合同类型/签署方/billing plan/资源",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S15",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Track contract stages and statuses",
+    "url": "https://help-flex.officernd.com/en/articles/248590-track-a-contract-through-its-stages-and-statuses",
+    "access_date": "2026-12-07",
+    "used_for": "status 与 stage 两套标签、续约流程",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S16",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "AR Aging dashboard",
+    "url": "https://help-flex.officernd.com/en/articles/248663-data-hub-ar-aging-dashboard",
+    "access_date": "2026-12-07",
+    "used_for": "四桶账龄、部分付款、Top 20",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S17",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Set up booking policies",
+    "url": "https://help.officernd.com/en/articles/248555-flex-set-up-booking-policies",
+    "access_date": "2026-12-07",
+    "used_for": "审批/缓冲/时长/check-in/no-show",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S18",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Booking credits explained",
+    "url": "https://help-flex.officernd.com/en/articles/248557-booking-credits-explained",
+    "access_date": "2026-12-07",
+    "used_for": "credit=1 小时、0.25 取整、coins",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S19",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Door access integrations",
+    "url": "https://help-flex.officernd.com/en/articles/249032-door-access-integrations",
+    "access_date": "2026-12-07",
+    "used_for": "Integration Hub 门禁授权模型",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S20",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Member portal support tickets",
+    "url": "https://help-flex.officernd.com/en/articles/284887-member-portal-submit-and-review-support-tickets",
+    "access_date": "2026-12-07",
+    "used_for": "报修工单分类/严重度/状态",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S21",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Contracts overview dashboard",
+    "url": "https://help-flex.officernd.com/en/articles/264456-data-hub-contracts-overview-dashboard",
+    "access_date": "2026-12-07",
+    "used_for": "New/Active/Ending 合同指标",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S22",
+    "product": "OfficeRnD",
+    "source_type": "API文档",
+    "title": "Contracts API v2",
+    "url": "https://developer.officernd.com/reference/contractscontroller_additem_apiv2",
+    "access_date": "2026-12-07",
+    "used_for": "合同 API 端点与组织范围",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S23",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Occupancy dashboard",
+    "url": "https://help.officernd.com/en/articles/248500-data-hub-occupancy-overview-dashboard",
+    "access_date": "2026-12-07",
+    "used_for": "出租率仪表盘",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S24",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Automatically collect payments",
+    "url": "https://help-flex.officernd.com/en/articles/658978-start-automatically-collecting-payments-from-members",
+    "access_date": "2026-12-07",
+    "used_for": "支付网关自动收款",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S25",
+    "product": "OfficeRnD",
+    "source_type": "API文档",
+    "title": "API v2 migration guide",
+    "url": "https://developer.officernd.com/docs/api-v2-migration-guide",
+    "access_date": "2026-12-07",
+    "used_for": "v1 到 v2 迁移",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S26",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Member invoicing",
+    "url": "https://helpcenter.cobot.me/en/articles/1269120-member-invoicing",
+    "access_date": "2026-12-07",
+    "used_for": "两条出账周期/自动扣款/重试",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S27",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Payment reminders",
+    "url": "https://helpcenter.cobot.me/en/articles/9553348-payment-reminders",
+    "access_date": "2026-12-07",
+    "used_for": "Open/Paid/Late、提醒记录",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S28",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Booking calendar",
+    "url": "https://helpcenter.cobot.me/en/articles/6290800-cobot-s-booking-calendar",
+    "access_date": "2026-12-07",
+    "used_for": "资源预订/重复预订/取消期",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S29",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Membership cancellations",
+    "url": "https://helpcenter.cobot.me/en/articles/642096-managing-membership-cancelations-and-deletions",
+    "access_date": "2026-12-07",
+    "used_for": "未来结束日/按比例/不退款",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S30",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Analytics overview",
+    "url": "https://helpcenter.cobot.me/en/articles/4993224-analytics-overview",
+    "access_date": "2026-12-07",
+    "used_for": "四张核心报表与收入口径",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S31",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Door access integrations",
+    "url": "https://helpcenter.cobot.me/en/articles/5296973-door-access-integrations",
+    "access_date": "2026-12-07",
+    "used_for": "Kisi/SALTO/tapkey 等门禁",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S32",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Wi-Fi RADIUS",
+    "url": "https://helpcenter.cobot.me/en/articles/4872927-setting-up-wifi-radius",
+    "access_date": "2026-12-07",
+    "used_for": "RADIUS/captive portal",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S33",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Time passes",
+    "url": "https://helpcenter.cobot.me/en/articles/4917977-time-passes",
+    "access_date": "2026-12-07",
+    "used_for": "小时/半天/全天次数包",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S34",
+    "product": "Cobot",
+    "source_type": "API文档",
+    "title": "Resources API",
+    "url": "https://dev.cobot.me/api-docs/resources",
+    "access_date": "2026-12-07",
+    "used_for": "资源字段 hidden/can_book/时长",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S35",
+    "product": "Cobot",
+    "source_type": "API文档",
+    "title": "Memberships API",
+    "url": "https://dev.cobot.me/api-docs/memberships",
+    "access_date": "2026-12-07",
+    "used_for": "会员查询/取消/恢复/删除",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S36",
+    "product": "Cobot",
+    "source_type": "API文档",
+    "title": "Bookings API",
+    "url": "https://dev.cobot.me/api-docs/bookings",
+    "access_date": "2026-12-07",
+    "used_for": "预订 CRUD、无状态字段",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S37",
+    "product": "Cobot",
+    "source_type": "帮助中心",
+    "title": "Checking in members and guests",
+    "url": "https://helpcenter.cobot.me/en/articles/642124-checking-in-members-guests",
+    "access_date": "2026-12-07",
+    "used_for": "到店 guest 登记与 day pass",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S38",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Invite guests to a booking",
+    "url": "https://help-flex.officernd.com/en/articles/867926-member-portal-invite-guests-and-visitors-to-a-booking",
+    "access_date": "2026-12-07",
+    "used_for": "会员邀请访客/前台签到",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S39",
+    "product": "OfficeRnD",
+    "source_type": "帮助中心",
+    "title": "Mobile Apps collection",
+    "url": "https://help-flex.officernd.com/en/collections/610381-mobile-apps",
+    "access_date": "2026-12-07",
+    "used_for": "官方移动 App 文档集",
+    "note": "官方公开页面"
+  },
+  {
+    "source_id": "S40",
+    "product": "Nexudus",
+    "source_type": "帮助中心",
+    "title": "Member portal Help Desk",
+    "url": "https://learn.nexudus.com/member-portal/dashboard/help-desk",
+    "access_date": "2026-12-07",
+    "used_for": "会员门户报修工单",
+    "note": "官方公开页面"
+  }
+]
